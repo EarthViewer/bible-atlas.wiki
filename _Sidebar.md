@@ -1,8 +1,8 @@
-* __[[Home|home]]__
+* [[Home|home]]
 * _User Guide_
-  - __Globe and View Controls__
-  - __Layers__
-  - __Books__
-  - __Settings__
+  - Globe and View Controls
+  - Layers
+  - Books
+  - Settings
 * _Developer Guide_
-  - 
+
